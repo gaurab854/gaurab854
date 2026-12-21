@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0f766e,100:0284c7&height=165&section=header&text=Gaurab%20Poudel&fontSize=42&fontColor=f8fafc&fontAlignY=38&desc=AI%20%26%20Web%20Engineer%20%E2%80%A2%20Full-Stack%20Developer%20%E2%80%A2%20CS%20Student&descSize=15&descAlignY=63&descColor=cbd5e1" width="100%" alt="Gaurab Poudel" />
+  <img src="./header.svg" width="100%" alt="Gaurab Poudel — AI & Web Engineer" />
 </p>
 
 <p align="center">
@@ -52,5 +52,5 @@ I'm a Computer Science student at **Tribhuvan University** based in **Pokhara, N
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=gaurab854&hide_border=true&background=00000000&ring=14b8a6&fire=38bdf8&currStreakLabel=14b8a6&sideLabels=94a3b8&currStreakNum=e2e8f0&sideNums=e2e8f0&dates=64748b" height="155" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=gaurab854&theme=tokyonight&hide_border=true&background=0d1117&ring=14b8a6&fire=38bdf8&currStreakLabel=14b8a6&sideLabels=cbd5e1&sideNums=f8fafc&currStreakNum=f8fafc&dates=94a3b8" height="155" alt="GitHub Streak" />
 </p>
