@@ -13,34 +13,15 @@
 
 ### About Me
 
-I'm a Computer Science student at **Tribhuvan University** based in **Pokhara, Nepal**, focused on building practical **AI/ML systems** and **full-stack web applications**. My work spans geospatial deep learning on satellite imagery, neural text restoration and OCR for historical Devanagari manuscripts, curated NLP datasets, and production async backends.
-
-- **Focus Areas:** Applied ML (Computer Vision, OCR, Geospatial & Spatio-Temporal Modeling, NLP) and Full-Stack Web Engineering
-- **Currently:** Researching Himalayan glacial lake phenology with Sentinel-2/SAR, building full-stack TypeScript apps, and scaling Python services
-- **Availability:** Open to software engineering & AI/ML internships, research collaborations, and select freelance projects
+I'm a Computer Science student at Tribhuvan University based in Pokhara, Nepal, focused on building practical AI/ML systems and full-stack web applications.
 
 ---
 
 ### Tech Stack
 
-| Domain | Technologies |
-| :--- | :--- |
-| **Languages** | <img src="https://skillicons.dev/icons?i=py,ts,js,cpp" height="28" alt="Python, TypeScript, JavaScript, C++" /> &nbsp; `SQL` |
-| **AI / ML & Vision** | <img src="https://skillicons.dev/icons?i=pytorch,opencv,sklearn" height="28" alt="PyTorch, OpenCV, scikit-learn" /> &nbsp; `LightGBM` · `XGBoost` · `CatBoost` · `Optuna` · `SHAP` |
-| **Data & Geospatial** | `Pandas` · `Polars` · `GeoPandas` · `Shapely` · `Folium` · `Google Earth Engine` · `Plotly` · `Jupyter` |
-| **Web & Backend** | <img src="https://skillicons.dev/icons?i=react,vite,nodejs" height="28" alt="React, Vite, Node.js" /> &nbsp; `Streamlit` · `Aiogram` · `SQLAlchemy` · `Alembic` · `Pydantic` |
-| **Data & Infra** | <img src="https://skillicons.dev/icons?i=postgres,supabase,redis,docker,nginx,cloudflare,git,githubactions" height="28" alt="PostgreSQL, Supabase, Redis, Docker, Nginx, Cloudflare, Git, GitHub Actions" /> &nbsp; `Pytest` |
-
----
-
-### Featured Work
-
-| Project | What It Does | Core Stack |
-| :--- | :--- | :--- |
-| [**Himalayan Lake Ice Phenology**](https://github.com/gaurab854/himalayan-lake-ice-phenology) | Spatio-temporal ML & Sentinel-2/SAR segmentation (`HimalayanUNet`, `ResNet34-UNet++`, GBDTs) to forecast glacial lake ice-off shifts and expansion | `PyTorch` `LightGBM` `XGBoost` `GEE` `Streamlit` `Docker` |
-| [**MANTRA**](https://github.com/AnjalSubedi/MANTRA-Manuscript-Analysis-and-Neural-Text-Restoration-Architecture) | Neural text restoration & OCR architecture (PP-OCRv6, CRNN-CTC, NRTR Guided-CTC) for degraded historical Devanagari manuscripts | `PyTorch` `OpenCV` `SciPy` `Playwright` `Pytest` |
-| [**Sanskrit Devanagari Corpus**](https://github.com/gaurab854/sanskrit-devanagari-corpus) | Cleaned & linguistically annotated 43,000+ line Sanskrit corpus from 5 classical texts for OCR and NLP benchmarks | `Python` `Pandas` `NLP` `Dataset Engineering` |
-| [**Premium_Bot**](https://github.com/gaurab854/Premium_Bot) | Production-ready asynchronous Telegram bot architecture with migrations, caching, rate-limiting, and containerized deployment | `Python` `Aiogram 3` `PostgreSQL` `SQLAlchemy` `Redis` `Docker` `Nginx` |
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,ts,cpp,pytorch,opencv,sklearn,react,postgres,supabase,redis,docker,git" alt="Tech Stack" />
+</p>
 
 ---
 
