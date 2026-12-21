@@ -15,13 +15,18 @@
 
 I'm a Computer Science student at Tribhuvan University based in Pokhara, Nepal, focused on building practical AI/ML systems and full-stack web applications.
 
+- **Availability:** Open to software engineering & AI/ML internships, research collaborations, and freelance projects.
+
 ---
 
 ### Tech Stack
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=py,ts,cpp,pytorch,opencv,sklearn,react,postgres,supabase,redis,docker,git" alt="Tech Stack" />
-</p>
+| Domain | Stack |
+| :--- | :--- |
+| **Languages** | <img src="https://skillicons.dev/icons?i=py,ts,cpp" height="28" alt="Python, TypeScript, C++" /> |
+| **AI / ML** | <img src="https://skillicons.dev/icons?i=pytorch,opencv,sklearn" height="28" alt="PyTorch, OpenCV, scikit-learn" /> |
+| **Web & Backend** | <img src="https://skillicons.dev/icons?i=react,vite,nodejs" height="28" alt="React, Vite, Node.js" /> |
+| **Data & Infra** | <img src="https://skillicons.dev/icons?i=postgres,supabase,redis,docker,nginx,git" height="28" alt="PostgreSQL, Supabase, Redis, Docker, Nginx, Git" /> |
 
 ---
 
